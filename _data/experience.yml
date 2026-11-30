@@ -26,7 +26,7 @@
 # Michelin
 - company: Michelin
   position: Leader Plateforme (Defsquare)
-  duration: Sept, 2022 &mdash; Auj
+  duration: Sept, 2022 &mdash; Janv 2026
   summary: Conception et supervision du développement d'une plateforme de données référentielles pour la transformation digitale des usines Michelin vers l'Industrie 4.0. Cette plateforme permet de créer et gérer des référentiels de données autour de la fabrication du pneumatique, en s'appuyant sur les concepts MBOM (Manufacturing Bill of Materials) et de jumeaux numériques.
   tasks: <ul class="resume-item-tasks-list"><li>Conception de l'architecture de la plateforme de données référentielles</li><li>Leadership et coordination des équipes de développement</li><li>Implémentation des concepts MBOM pour la gestion des données de fabrication</li><li>Design et développement des capacités coeurs de la plateforme référentielle</li><li>Accompagnement des équipes métier dans la transformation digitale</li><li>Accompagnement et formation des équipes de développement (Craft, Clojure, DDD)</li></ul>
   environment: Industrie 4.0, MBOM, Digital Twins, Clojure, Java, Angular, Kubernetes, Postgres, Azure, Kafka, Event-Driven Architecture, DDD
