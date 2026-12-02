@@ -11,7 +11,7 @@ sass:
 # Resume settings
 resume_avatar:                  "true"
 resume_name:                    "David Panza"
-resume_title:                   "Architecte & Software Craftsman"
+resume_title:                   "Développeur, Lead Dev & Architecte"
 resume_contact_email:           "david@defsquare.io"
 resume_contact_telephone:       "+330644169452"
 resume_contact_address:         "6 rue du prinquiau, 44100 Nantes"
@@ -27,7 +27,7 @@ resume_looking_for_work:        "yes"
 # comment out to hide
 resume_section_experience:      true
 resume_section_education:       true
-resume_section_projects:        false
+resume_section_projects:        true
 resume_section_skills:          true
 resume_section_recognition:     true
 resume_section_links:           false

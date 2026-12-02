@@ -1,16 +1,23 @@
 # Projects
 # uncomment the urls if you wish to display them, and add your own URL
 
-# donutfinder.io
-- project: donutfinder.io
-  role: Founder & Primary Developer
-  duration: 2012 &mdash; Present
-  # url: "#"
-  description: Donut Locator is an open source node/ember app that lets users find donuts within a defined radius from their home.
+# Scenari
+- project: Scenari
+  role: Principal développeur et mainteneur
+  duration: 2020 &mdash; Present
+  url: "https://github.com/defsquare/scenari"
+  description: Librairie d'automatisation de scenario Gherkin dans l'écosystème Clojure
 
-#Springfield Donut Eater's User Group
-- project: Springfield Donut Eater's User Group
-  role: Co-Founder & Organizer
-  duration: 2007 &mdash; Present
-  # url: "#"
-  description: DEUG is a local monthly meetup in Springfield where we share all the latest tips and tricks for dat donut lifestyle. I organize the group, and typically eat most of the donuts.
+# Datagraph
+- project: DataGraph
+  role: Principal développeur et mainteneur
+  duration: 2026 &mdash; Present
+  url: "https://github.com/defsquare/datagraph"
+  description: Outil de visualisation de donnée sous forme de graphe, incluant un zoom sémantique
+
+# AI Handbook
+- project: Handbook IA
+  role: Auteur et mainteneur
+  duration: 2026 &mdash; Present
+  url: "https://ai-handbook.defsquare.com/"
+  description: Livret blanc qui rassemble des recommandations concrètes pour l'usage quotidien de l'IA dans l'ingénierie logicielle
