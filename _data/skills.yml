@@ -1,6 +1,6 @@
 # Skills
 - skill: IA agentique
-  description: Claude Code, Copilot, Cursor, MCP, skills & prompts réutilisables, context et harness engineering, spec-driven development (EARS, Gherkin), coaching et gouvernance IA
+  description: Claude Code, MCP, skills & prompts réutilisables, context et harness engineering, spec-driven development (EARS), coaching et gouvernance IA
 
 - skill: Gouvernance engineering
   description: Référentiels de standards de développement (SWEBOK V4), cartographie des pratiques multi-équipes, gap analysis, ateliers collaboratifs (Miro)
@@ -9,10 +9,13 @@
   description: Ingénierie pédagogique, parcours sur mesure en classe inversée, mob programming, évaluation par compétences, Qualiopi, Open Badges
 
 - skill: Architecture
-  description: Event Driven Architecture, SOA, micro-services et systèmes distribués
+  description: Event Driven Architecture, REST, SOA, micro-services et systèmes distribués, C4 model, ADR, cartographie applicative et des flux
 
 - skill: Patterns
   description: CQRS, event sourcing, port-adapter, Circuit Breaker, Bulkhead, Retry/Timeout, Outbox/Inbox, idempotence
+
+- skill : Pilotage
+  description: backlog technique, rédaction d'Epics, priorisation de la dette, gestion des dépendances inter-équipes, gouvernance technique
 
 - skill: Pratiques agiles
   description: Scrum, Kanban, Scum-ban, extrêmes programming (XP)
@@ -26,5 +29,8 @@
 - skill: Frameworks / libs
   description: Spring, Spring Boot, GWT, Axon, AngularJs 1.x, React/Redux, Re-frame, ClojureSpec
 
+- skill: Données et messaging
+  description: Kafka, RabbitMQ, PostgreSQL, Mongo, Redis, Elasticsearch, Solr
+
 - skill : Ops
-  description: GoCD, Jenkins, GitlabCI, Docker, Kubernetes
+  description: GoCD, Jenkins, GitlabCI, Docker, Kubernetes, OpenTelemetry, Grafana
