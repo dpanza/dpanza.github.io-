@@ -15,7 +15,7 @@
   description: CQRS, event sourcing, port-adapter, Circuit Breaker, Bulkhead, Retry/Timeout, Outbox/Inbox, idempotence
 
 - skill : Pilotage
-  description: backlog technique, rédaction d'Epics, priorisation de la dette, gestion des dépendances inter-équipes, gouvernance technique
+  description: backlog technique, rédaction d'épique, priorisation de la dette, gestion des dépendances inter-équipes, gouvernance technique
 
 - skill: Pratiques agiles
   description: Scrum, Kanban, Scum-ban, extrêmes programming (XP)
